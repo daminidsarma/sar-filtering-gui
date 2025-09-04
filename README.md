@@ -13,12 +13,8 @@ A reproducible, GUI-driven toolkit for **speckle reduction** in **SAR imagery**.
   - **Median / Mean** (baselines)
   - **Guided filter**
   - **Wavelet-based**
-  - **EAWF** (Edge-Aware Wiener-like) and **EGF** (Edge-preserving Gaussian / Guided variants)
 - **Metrics** for quantitative evaluation on user-chosen ROIs:
   - **ENL** (Equivalent Number of Looks), **MSE / RMSE**, **PSNR**, **SSIM** (where applicable)
-- **Side-by-side previews** of original vs. filtered outputs
-- **Batch mode** for evaluating multiple scenes in one go
-- **Export** of filtered GeoTIFF/PNG and metrics CSV
 
 ---
 
@@ -56,7 +52,6 @@ sar-filtering-gui/
 
 ## ⚙️ Requirements
 
-- Python **3.10+**
 - Core libraries (extend as needed):
   ```txt
   jupyter
@@ -72,8 +67,6 @@ sar-filtering-gui/
   pillow
   ipywidgets
   ```
-
-> If you later provide a standalone app (e.g., Streamlit/PyQt), add `streamlit` or `pyqt5` to `requirements.txt` and a `run_app.py` entry point.
 
 ---
 
@@ -97,7 +90,7 @@ sar-filtering-gui/
    jupyter notebook
    # open notebooks/GUI_SAR_Filters.ipynb
    ```
-5) **Load a SAR image** from `data/raw/`, pick a **filter** and **window size**, optionally draw/select **ROI(s)** for metrics.  
+5) **Load a SAR image** from `data/raw/`, pick a **filter** and **window size**.
 6) **Export** results to `data/processed/` and metrics to `results/reports/`.
 
 ---
@@ -118,17 +111,7 @@ sar-filtering-gui/
 - Track experiments via a simple CSV (filter, params, ENL, SSIM, etc.) in `results/reports/metrics.csv`.  
 - Use **Git LFS** for large GeoTIFFs if needed.
 
----
 
-## 🤝 Contributing
-
-Issues and PRs are welcome. Please attach example patches and short before/after figures for new filters.
-
----
-
-## 📜 License
-
-Add a `LICENSE` file (e.g., MIT) to clarify reuse.
 
 ---
 
