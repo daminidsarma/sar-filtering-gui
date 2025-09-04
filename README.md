@@ -38,18 +38,6 @@ sar-filtering-gui/
 └── README.md
 ```
 
-> Place your uploaded `GUI_SAR_Filters.ipynb` under `notebooks/`.
-
----
-
-## 🛰️ Data Notes
-
-- Recommended inputs: **Sentinel‑1 GRD** (VV/VH) or other SAR GeoTIFFs.  
-- Preprocessing steps (optional but helpful): **Radiometric calibration**, **terrain correction**, and **linearization** (if your scenes are in dB).  
-- The notebook expects single‑band inputs (per polarization). Multi‑band stacks can be split beforehand.
-
----
-
 ## ⚙️ Requirements
 
 - Core libraries (extend as needed):
